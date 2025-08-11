@@ -1,0 +1,6 @@
+streamlit
+requests
+datasets
+trl
+peft
+huggingface_hub
