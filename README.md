@@ -6,6 +6,8 @@
 ```markdown
 # 🏦 Bank Genius Assistant
 
+![Bank Genius Assistant Screenshot](finPilotscreenshort.jpg.png)
+
 The **Bank Genius Assistant** is a Streamlit-powered AI chatbot that helps users understand banking and finance concepts, especially in the Indian context. It uses a large language model hosted on Hugging Face (`DeepSeek-R1-Distill-Qwen-32B`) to respond to real user queries.
 
 ---
@@ -111,5 +113,6 @@ This project is intended for educational and personal use. Please follow Hugging
 > Built with ❤️ using Streamlit and Hugging Face
 
 ```
+im
 
 ---
